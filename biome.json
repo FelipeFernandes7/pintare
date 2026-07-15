@@ -30,7 +30,16 @@
   "assist": {
     "actions": {
       "source": {
-        "organizeImports": "on"
+        "organizeImports": "on",
+        "options": {
+          "groups": [
+            [":NODE:"],
+            ["react", "next", "next/**"],
+            [":PACKAGE:"],
+            ["@/**"],
+            ["./**", "../**"]
+          ]
+        }
       }
     }
   }
