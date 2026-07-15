@@ -113,7 +113,7 @@ function HeroArt() {
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-ink pb-24 pt-8 sm:pt-10">
+    <section className="relative overflow-hidden bg-ink pb-24 pt-8 sm:pt-10 mt-20">
       <div className="pointer-events-none absolute inset-0 bg-grain opacity-[0.05] mix-blend-overlay" />
       <div className="pointer-events-none absolute -left-40 top-1/3 h-96 w-96 rounded-full bg-emerald/20 blur-[120px]" />
 
